@@ -1,0 +1,17 @@
+TASK 1 - Multi-Format Ingestion
+Run 1: indexed 4 files, 26 chunks
+Run 2: 4 unchanged -> skipped
+Run 3 (1 changed): re-indexed 1 file -> ['employee_handbook.docx'], skipped 3
+
+OCR fallback chunk (scanned page):
+  salary_revision_policy.pdf | page 2 (OCR) | HR-303 Revision Bands (Confidential) Outstanding rating gets a 14 percent salary hike. Good rating gets an 8 percent salary hike. Needs Improvement ra
+
+Metadata of one chunk:
+  source: salary_revision_policy.pdf
+  page_or_section: page 2 (OCR)
+  created_date: 2026-12-17T07:35:58+00:00
+  last_synced_at: 2026-12-17T07:36:07+00:00
+  allowed_roles: ['hr']
+
+POST /ingest -> task_id d88bc354-9b71-4f32-8695-67c437b6f810 (returned in 0.05s)
+GET /ingest/{task_id} -> SUCCESS
