@@ -1,8 +1,0 @@
-TASK 4 - RAGAS evaluation (quick run: 3 questions)
-Config A: faithfulness 0.89, answer_relevancy 0.88, context_precision 1.00, context_recall 1.00, refused 3/3
-Config B: faithfulness 1.00, answer_relevancy 0.87, context_precision 1.00, context_recall 0.77, refused 3/3
-
-3 worst questions:
-  [generation] How many days of annual leave does a permanent employee get per year?
-  [no clear failure] When is a medical certificate needed for sick leave?
-  [no clear failure] How many unused annual leave days can be carried forward?
