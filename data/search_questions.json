@@ -1,0 +1,12 @@
+[
+ {"q": "HR-204", "source": "leave_policy.pdf", "evidence": "HR-204"},
+ {"q": "What does HR-208 say?", "source": "leave_policy.pdf", "evidence": "HR-208"},
+ {"q": "HR-302", "source": "salary_revision_policy.pdf", "evidence": "HR-302"},
+ {"q": "HR-206", "source": "leave_policy.pdf", "evidence": "HR-206"},
+ {"q": "How many vacation days move into next year?", "source": "leave_policy.pdf", "evidence": "carried forward"},
+ {"q": "I am ill for three days, do I need proof from a doctor?", "source": "leave_policy.pdf", "evidence": "medical certificate"},
+ {"q": "Can I do my job from my house?", "source": "employee_handbook.docx", "evidence": "work from home"},
+ {"q": "My computer got stolen, whom should I inform?", "source": "employee_handbook.docx", "evidence": "lost laptop"},
+ {"q": "How long before quitting should I tell the company?", "source": "employee_handbook.docx", "evidence": "60 days notice"},
+ {"q": "How big is the raise for top performers?", "source": "salary_revision_policy.pdf", "evidence": "14 percent"}
+]

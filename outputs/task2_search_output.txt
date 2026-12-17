@@ -1,0 +1,14 @@
+TASK 2 - Hybrid Search and Reranking (hit = correct chunk in top 3)
+#  BM25  Vec   Hyb   Rerank  Question
+1  Y     Y     Y     Y       HR-204
+2  Y     -     Y     Y       What does HR-208 say?
+3  Y     Y     Y     Y       HR-302
+4  Y     -     Y     Y       HR-206
+5  Y     -     Y     Y       How many vacation days move into next year?
+6  -     Y     Y     Y       I am ill for three days, do I need proof from a doctor?
+7  Y     Y     Y     Y       Can I do my job from my house?
+8  -     Y     Y     Y       My computer got stolen, whom should I inform?
+9  -     Y     Y     Y       How long before quitting should I tell the company?
+10 -     Y     -     Y       How big is the raise for top performers?
+
+Hit rate @3: BM25 6/10 | Vector 7/10 | Hybrid 9/10 | Hybrid + rerank 10/10
