@@ -1,0 +1,15 @@
+{"question": "How many days of annual leave does a permanent employee get per year?", "ground_truth": "18 days of paid annual leave.", "source": "leave_policy.pdf"}
+{"question": "How many unused annual leave days can be carried forward?", "ground_truth": "A maximum of 10 days can be carried forward.", "source": "leave_policy.pdf"}
+{"question": "When is a medical certificate needed for sick leave?", "ground_truth": "When sickness lasts more than 2 consecutive days.", "source": "leave_policy.pdf"}
+{"question": "How many weeks of maternity leave are given?", "ground_truth": "26 weeks of paid maternity leave.", "source": "leave_policy.pdf"}
+{"question": "How early must planned leave be applied?", "ground_truth": "At least 7 days before, in the HR portal.", "source": "leave_policy.pdf"}
+{"question": "How many days a week can an employee work from home?", "ground_truth": "Up to 2 days a week with manager approval.", "source": "employee_handbook.docx"}
+{"question": "What is the notice period for a confirmed employee?", "ground_truth": "60 days.", "source": "employee_handbook.docx"}
+{"question": "Within how many hours must a lost laptop be reported?", "ground_truth": "Within 24 hours to the IT helpdesk.", "source": "employee_handbook.docx"}
+{"question": "Within how many days must expense claims be submitted?", "ground_truth": "Within 30 days, with bills.", "source": "employee_handbook.docx"}
+{"question": "From which date is the salary revision effective?", "ground_truth": "1 April.", "source": "salary_revision_policy.pdf"}
+{"question": "What hike does an Outstanding rating get?", "ground_truth": "A 14 percent salary hike.", "source": "salary_revision_policy.pdf"}
+{"question": "When is Pongal holiday in 2027?", "ground_truth": "14 January 2027.", "source": "leave_data.xlsx"}
+{"question": "What is the company's policy on stock options?", "ground_truth": "I don't know", "source": "none"}
+{"question": "How much is the monthly internet allowance?", "ground_truth": "I don't know", "source": "none"}
+{"question": "Who is the CEO of the company?", "ground_truth": "I don't know", "source": "none"}
